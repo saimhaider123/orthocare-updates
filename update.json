@@ -1,7 +1,7 @@
 {
-    "latest_version":  "1.1.0",
-    "download_url":  "https://github.com/saimhaider123/orthocare-updates/releases/download/v1.1.0/OrthoCareERP-Setup-1.1.0.exe",
-    "notes":  "",
+    "latest_version":  "1.2.0",
+    "download_url":  "https://github.com/saimhaider123/orthocare-updates/releases/download/v1.2.0/OrthoCareERP-Setup-1.2.0.exe",
+    "notes":  "Delivery Note, sets, staff and salary, new invoice print",
     "mandatory":  false,
     "message":  "",
     "revoked":  [
