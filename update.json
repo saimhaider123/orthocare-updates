@@ -1,10 +1,8 @@
 {
-    "latest_version":  "1.2.1",
-    "download_url":  "https://github.com/saimhaider123/orthocare-updates/releases/download/v1.2.1/OrthoCareERP-Setup-1.2.1.exe",
-    "notes":  "Delivery Note, sets, staff and salary, new invoice print",
-    "mandatory":  false,
-    "message":  "",
-    "revoked":  [
-
-                ]
+  "latest_version": "1.3.0",
+  "download_url": "https://github.com/saimhaider123/orthocare-updates/releases/download/v1.3.0/OrthoCareERP-Setup-1.3.0.exe",
+  "notes": "New delivery note format (logo, QR code, KHI-DN number, PO #, hospital and patient details, item code, expiry, lot, WHS, UOM), PO # on challan, delivery note \"Please Note\" in Settings.",
+  "mandatory": false,
+  "message": "",
+  "revoked": []
 }
