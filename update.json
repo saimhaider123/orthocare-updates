@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.4.0",
-  "download_url": "https://github.com/saimhaider123/orthocare-updates/releases/download/v1.4.0/OrthoCareERP-Setup-1.4.0.exe",
-  "notes": "Sales invoice print in RECH style: Date - Time, Purchase Order # and Delivery Note # in the details, details box from the centre with Bill To the same height, item code on one line, system-generated note and Prepared/Printed By box at the bottom. Bank details tick on invoice. Numbers: KHI-SINV-000001 and OCE-PO-00001. Supplier type Importer.",
+  "latest_version": "1.4.1",
+  "download_url": "https://github.com/saimhaider123/orthocare-updates/releases/download/v1.4.1/OrthoCareERP-Setup-1.4.1.exe",
+  "notes": "Profit fixed: items without a stock cost now use the product purchase price; if no purchase price is entered the invoice says so instead of showing 100% profit. Entering a purchase price later also fixes older stock and invoices.",
   "mandatory": false,
   "message": "",
   "revoked": []
