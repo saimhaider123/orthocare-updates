@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.3.4",
-  "download_url": "https://github.com/saimhaider123/orthocare-updates/releases/download/v1.3.4/OrthoCareERP-Setup-1.3.4.exe",
-  "notes": "Delivery note as per your notes: bigger logo with address below it, date in a box, PO # then Doctor / Patient / MR No., no USED tick box on paper, WHS shows WHM, \"Signature & Stamp\". PDF file name is now the delivery note number.",
+  "latest_version": "1.4.0",
+  "download_url": "https://github.com/saimhaider123/orthocare-updates/releases/download/v1.4.0/OrthoCareERP-Setup-1.4.0.exe",
+  "notes": "Sales invoice print in RECH style: Date - Time, Purchase Order # and Delivery Note # in the details, details box from the centre with Bill To the same height, item code on one line, system-generated note and Prepared/Printed By box at the bottom. Bank details tick on invoice. Numbers: KHI-SINV-000001 and OCE-PO-00001. Supplier type Importer.",
   "mandatory": false,
   "message": "",
   "revoked": []
