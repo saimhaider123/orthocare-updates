@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.4.1",
-  "download_url": "https://github.com/saimhaider123/orthocare-updates/releases/download/v1.4.1/OrthoCareERP-Setup-1.4.1.exe",
-  "notes": "Profit fixed: items without a stock cost now use the product purchase price; if no purchase price is entered the invoice says so instead of showing 100% profit. Entering a purchase price later also fixes older stock and invoices.",
+  "latest_version": "1.4.2",
+  "download_url": "https://github.com/saimhaider123/orthocare-updates/releases/download/v1.4.2/OrthoCareERP-Setup-1.4.2.exe",
+  "notes": "Invoice numbers now really start at KHI-SINV-000001. Invoice: address (2 lines) and phone under the logo, bigger bold invoice number, Bank Details beside the totals and Please Note below them, full column names (Discount, Gross Amount, Tax Rate, GST Amount), same font size in all cells. Delivery note: address in 2 lines + phone (no NTN/STN), Date, PO #, Doctor, Patient, MR No. in one table.",
   "mandatory": false,
   "message": "",
   "revoked": []
